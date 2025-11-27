@@ -1,0 +1,18 @@
+[project]
+name = "app-tracker-gtk"
+version = "0.1.0"
+description = "Dashboard GTK para trackear uso de paquetes, librerías y comandos."
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "PyGObject",
+    "matplotlib>=3.10.7",
+    "psutil",
+    "requests",
+    "seaborn>=0.13.2",
+    "pandas>=2.2.2",
+]
+
+[project.scripts]
+app-tracker-gtk = "app_tracker_gtk:main"
